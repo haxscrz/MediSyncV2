@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+*.apk
+*.ap_
+*.aab
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Android
+*.jks
+*.keystore
+local.properties
+
+# Firebase
+google-services.json
+
+# Output
+out/
+release/
+
+# OS
+.DS_Store
+Thumbs.db

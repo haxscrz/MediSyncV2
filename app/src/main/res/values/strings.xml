@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MediSync</string>
+    <string name="app_description">Track your medicines and get reminders</string>
+
+    <!-- Navigation -->
+    <string name="tab_home">Home</string>
+    <string name="tab_tracker">Tracker</string>
+    <string name="tab_pharmacy">Pharmacy</string>
+    <string name="tab_health">Health</string>
+    <string name="tab_profile">Profile</string>
+
+    <!-- Authentication -->
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="logout">Logout</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="phone">Phone Number</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="sign_in_with_facebook">Sign in with Facebook</string>
+    <string name="sign_in_with_apple">Sign in with Apple</string>
+    <string name="sign_in_with_phone">Sign in with Phone</string>
+
+    <!-- Medicine Tracker -->
+    <string name="add_medicine">Add Medicine</string>
+    <string name="medicine_name">Medicine Name</string>
+    <string name="dosage">Dosage</string>
+    <string name="frequency">Frequency</string>
+    <string name="time_to_take">Time to Take</string>
+    <string name="scan_qr">Scan QR Code</string>
+    <string name="prescription">Prescription</string>
+    <string name="mark_as_taken">Mark as Taken</string>
+    <string name="medicine_list">Medicine List</string>
+    <string name="no_medicines">No medicines added yet</string>
+
+    <!-- Pharmacy Locator -->
+    <string name="nearby_pharmacies">Nearby Pharmacies</string>
+    <string name="location">Location</string>
+    <string name="distance">Distance</string>
+    <string name="open_hours">Open Hours</string>
+    <string name="call">Call</string>
+    <string name="directions">Directions</string>
+
+    <!-- Health Tips & Videos -->
+    <string name="health_tips">Health Tips</string>
+    <string name="recommended_videos">Recommended Videos</string>
+    <string name="watch_now">Watch Now</string>
+    <string name="category">Category</string>
+
+    <!-- General -->
+    <string name="add">Add</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="error">Error</string>
+    <string name="loading">Loading...</string>
+    <string name="no_internet">No internet connection</string>
+</resources>
